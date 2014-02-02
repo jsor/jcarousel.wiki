@@ -1,0 +1,1 @@
+* [jcarousel-status](https://github.com/fzoccara/jcarousel-status) - Display the status of your carousel.
